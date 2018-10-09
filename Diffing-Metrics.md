@@ -2,7 +2,7 @@ The tool `sa-metrics` can be used to compute different evolution metrics between
 It works on output archived produced by the `sa-disassemble` tool.
 Same inclusion/exclusion parameters can be passed to this function:
 
-```python
+```
 usage: sa-metrics [-h] [--verbose] [--onlyapppackage] [--fulllinesofcode]
                   [--aggregateoperators] [--include-unpackaged]
                   [--exclude-lists [EXCLUDE_LISTS [EXCLUDE_LISTS ...]]]
