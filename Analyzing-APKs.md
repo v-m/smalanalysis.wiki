@@ -49,7 +49,7 @@ project.parseProject(smali, package=None, skiplists=None, includelist=None, incl
 The `sa-including-debug` tool is used to debug how the tool will include/exclude 
 packages accordingly to the passed parameters.
 
-```python
+```
 $ ./sa-including-debug --help
 usage: sa-including-debug [-h] [--onlyapppackage] [--include-unpackaged]
                           [--exclude-lists [EXCLUDE_LISTS [EXCLUDE_LISTS ...]]]
